@@ -237,4 +237,4 @@ The extension uses Drive API `files.get`, `files.list`, and `files.update` opera
 
 The source identifies this software as proprietary to Openroot Systems. No standalone `LICENSE` file is included in the repository.
 
-© 2024 Openroot Systems. [openrootsystems.in](https://openrootsystems.in/)
+© 2026 Openroot Systems. [openrootsystems.in](https://openrootsystems.in/)

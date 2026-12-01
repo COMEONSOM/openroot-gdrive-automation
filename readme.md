@@ -2,7 +2,7 @@
 
   <h1>Openroot GDrive Automation System</h1>
   <p><strong>Intelligent Google Drive File Organizer and Renamer</strong></p>
-  <p>Built by <a href="https://openroot.in/">Openroot Systems</a></p>
+  <p>Built by <a href="https://openrootsystems.in/">Openroot Systems</a></p>
 
   <p>
     <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
@@ -231,7 +231,7 @@ The extension will appear in your Chrome toolbar.
 
 <div align="center">
 
-**Maintained by [Openroot Systems](https://openroot.in/)**
+**Maintained by [Openroot Systems](https://openrootsystems.in/)**
 
 <p>
   <img src="https://img.shields.io/badge/Platform-Chrome_Extension-4285F4?style=flat-square&logo=googlechrome&logoColor=white" alt="Chrome">

@@ -1,7 +1,7 @@
 /**
- * @product     Drive Smart Renamer
- * @company     OpenRoot Systems
- * @copyright   © 2024 OpenRoot Systems. All rights reserved.
+ * @product     Auto File Renamer
+ * @company     Openroot Systems
+ * @copyright   © 2024 Openroot Systems. All rights reserved.
  * @license     Proprietary — Unauthorized copying, cloning, or redistribution
  *              of this software is strictly prohibited.
  */

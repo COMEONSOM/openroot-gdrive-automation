@@ -4,7 +4,7 @@
   "version": "10.1.4",
   "short_name": "File Renamer",
   "description": "Intelligently rename Google Drive media files. Built by Openroot Systems.",
-  "author": "Openroot Systems <hello@openrootsystems.com>",
+  "author": "Openroot Systems <hello@openrootsystems.in>",
 
   "permissions": [
     "activeTab",

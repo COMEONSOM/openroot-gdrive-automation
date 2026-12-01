@@ -5,38 +5,37 @@
   "short_name": "File Renamer",
   "description": "Intelligently rename Google Drive media files. Built by Openroot Systems.",
   "author": "Openroot Systems <hello@openrootsystems.in>",
-
   "permissions": [
     "activeTab",
-    "identity"
+    "identity",
+    "storage"
   ],
-
   "host_permissions": [
     "https://www.googleapis.com/*",
     "https://drive.google.com/*"
   ],
-
   "oauth2": {
     "client_id": "889049138081-5le5i2mg2m6rdce5rba4kvdl8igbsdjq.apps.googleusercontent.com",
     "scopes": [
       "https://www.googleapis.com/auth/drive"
     ]
   },
-
   "content_scripts": [
     {
-      "matches": ["https://drive.google.com/*"],
-      "js": ["content.js"],
+      "matches": [
+        "https://drive.google.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
       "run_at": "document_idle"
     }
   ],
-
   "icons": {
     "16": "icon.png",
     "48": "icon.png",
     "128": "icon.png"
   },
-
   "action": {
     "default_popup": "popup.html",
     "default_title": "GDrive Automation",
